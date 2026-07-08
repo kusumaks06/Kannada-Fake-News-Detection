@@ -56,6 +56,11 @@ Fake_news_detection/
 └── .gitignore
 ```
 
+##  sreenshots
+
+-![Dataset Screenshot](screenshots/dataset.png)
+
+-![output Screenshot](screenshots/output.png)
 
 ##  Future Improvements
 
